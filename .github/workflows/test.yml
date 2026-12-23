@@ -1,0 +1,9 @@
+name: Desktop simulation
+on: [push, pull_request]
+jobs:
+  simulation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run C++ simulation
+        run: make test
